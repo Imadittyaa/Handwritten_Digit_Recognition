@@ -55,10 +55,8 @@ The CNN extracts spatial features from handwritten digit images using convolutio
 
 | Model | Test Accuracy |
 |---|---|
-| ANN | Add your result |
-| CNN | Add your result |
-
-*Replace the placeholders with your actual test accuracy.*
+| ANN | 97.20% |
+| CNN | 99.11% |
 
 ## Training Visualizations
 
