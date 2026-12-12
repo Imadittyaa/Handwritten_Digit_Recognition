@@ -66,24 +66,28 @@ The CNN extracts spatial features from handwritten digit images using convolutio
 
 Add your ANN accuracy and loss plots here.
 
-<img width="556" height="413" alt="image" src="https://github.com/user-attachments/assets/94dc4d9d-2fd4-4898-9541-9e416cb69684" />
-
-<img width="556" height="413" alt="image" src="https://github.com/user-attachments/assets/847aea44-ed75-44a6-a1c3-1038f738f7b2" />
-
+<img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/dd1c9776-f33e-4f86-a770-4c3c1269f118" />
+<img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/94a6c447-9d0f-4a91-8e38-bec88b66570f" />
 
 ### CNN Training Performance
 
 Add your CNN accuracy and loss plots here.
 
-<img width="556" height="413" alt="image" src="https://github.com/user-attachments/assets/f7dc585b-a235-4096-a2a3-ccce35e89a94" />
-<img width="565" height="413" alt="image" src="https://github.com/user-attachments/assets/f346a18a-da7e-4648-bddc-00a6c7cbf82d" />
-
+<img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/f229854d-e26d-42b5-9eb2-df7a1fdd3ee2" />
+<img width="584" height="455" alt="image" src="https://github.com/user-attachments/assets/857fea39-b0df-4739-9688-6c801840dbe1" />
 
 ## Misclassified Images
 
 The project also visualizes 5 incorrectly classified test images to understand where the model struggles.
 
 <img width="390" height="125" alt="image" src="https://github.com/user-attachments/assets/b0b58e14-63fa-47e5-ae3f-2a4064abe5a9" />
+
+## ANN vs CNN
+
+ANN Validation Accuracy: 97.20%
+CNN Validation Accuracy: 99.11%
+Difference: 1.91% (CNN improvement)
+<img width="540" height="374" alt="image" src="https://github.com/user-attachments/assets/2709fa2d-7998-40f0-a1f6-3888bd563f51" />
 
 ## Technologies Used
 
