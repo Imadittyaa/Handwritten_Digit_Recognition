@@ -65,6 +65,7 @@ The CNN extracts spatial features from handwritten digit images using convolutio
 Add your ANN accuracy and loss plots here.
 
 <img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/dd1c9776-f33e-4f86-a770-4c3c1269f118" />
+
 <img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/94a6c447-9d0f-4a91-8e38-bec88b66570f" />
 
 ### CNN Training Performance
@@ -72,6 +73,7 @@ Add your ANN accuracy and loss plots here.
 Add your CNN accuracy and loss plots here.
 
 <img width="576" height="455" alt="image" src="https://github.com/user-attachments/assets/f229854d-e26d-42b5-9eb2-df7a1fdd3ee2" />
+
 <img width="584" height="455" alt="image" src="https://github.com/user-attachments/assets/857fea39-b0df-4739-9688-6c801840dbe1" />
 
 ## Misclassified Images
@@ -83,9 +85,14 @@ The project also visualizes 5 incorrectly classified test images to understand w
 ## ANN vs CNN
 
 ANN Validation Accuracy: 97.20%
+
 CNN Validation Accuracy: 99.11%
+
 Difference: 1.91% (CNN improvement)
+
 <img width="540" height="374" alt="image" src="https://github.com/user-attachments/assets/2709fa2d-7998-40f0-a1f6-3888bd563f51" />
+
+**CNN model is better than ANN Model.**
 
 ## Technologies Used
 
